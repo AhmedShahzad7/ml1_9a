@@ -42,6 +42,11 @@ app.config['TEMPLATES_AUTO_RELOAD'] = True
 def index():
     return render_template("index.html", feature_meta=feature_meta)
 
+@app.route('/login')
+def login():
+    return "Login Page - Added by Ahmed Shahzad"
+
+
 @app.route("/predict", methods=["POST"])
 def predict():
     # build input vector in same order as feature_list
